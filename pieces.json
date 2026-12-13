@@ -4731,112 +4731,12 @@
     "brief": "Anonymised copy sample. Story characters, dialogue and outcomes are creative scenarios, not verified testimonials. Original accompanying story images included."
   },
   {
-    "id": "kp-routine",
-    "title": "A routine worth coming back to.",
-    "format": "BOF static · Concept",
-    "niche": "Keratosis pilaris · Body care",
-    "client": "Unbranded portfolio concept",
-    "category": "Keratosis pilaris",
-    "awareness": "Product-aware",
-    "headlines": [
-      "A routine worth coming back to."
-    ],
-    "hooks": [
-      "A routine worth coming back to."
-    ],
-    "body": [
-      "See the formula. Read the directions. Make the next step an informed one.",
-      "CTA: Explore Keratosis pilaris body care",
-      "A bottom-of-funnel creative concept for returning visitors considering a purchase. Generic packaging is illustrative. No campaign results are attributed to this concept."
-    ],
-    "words": 47,
-    "images": [
-      "kp-routine.svg"
-    ],
-    "brief": "New speculative creative, made for this portfolio. Not presented as commissioned, published or performance-tested client work."
-  },
-  {
-    "id": "hp-consideration",
-    "title": "Still thinking it over?",
-    "format": "BOF static · Concept",
-    "niche": "Hyperpigmentation · Body care",
-    "client": "Unbranded portfolio concept",
-    "category": "Hyperpigmentation",
-    "awareness": "Product-aware",
-    "headlines": [
-      "Still thinking it over?"
-    ],
-    "hooks": [
-      "Still thinking it over?"
-    ],
-    "body": [
-      "Ingredients. Directions. Your routine. Everything to consider before you choose.",
-      "CTA: Explore the Hyperpigmentation formula",
-      "A bottom-of-funnel creative concept for returning visitors considering a purchase. Generic packaging is illustrative. No campaign results are attributed to this concept."
-    ],
-    "words": 41,
-    "images": [
-      "hp-consideration.svg"
-    ],
-    "brief": "New speculative creative, made for this portfolio. Not presented as commissioned, published or performance-tested client work."
-  },
-  {
-    "id": "kp-label",
-    "title": "Start with the label.",
-    "format": "BOF static · Concept",
-    "niche": "Keratosis pilaris · Body care",
-    "client": "Unbranded portfolio concept",
-    "category": "Keratosis pilaris",
-    "awareness": "Product-aware",
-    "headlines": [
-      "Start with the label."
-    ],
-    "hooks": [
-      "Start with the label."
-    ],
-    "body": [
-      "A closer look at the formula before it joins your shelf.",
-      "CTA: See ingredients & directions",
-      "A bottom-of-funnel creative concept for returning visitors considering a purchase. Generic packaging is illustrative. No campaign results are attributed to this concept."
-    ],
-    "words": 42,
-    "images": [
-      "kp-label.svg"
-    ],
-    "brief": "New speculative creative, made for this portfolio. Not presented as commissioned, published or performance-tested client work."
-  },
-  {
-    "id": "hp-shelf",
-    "title": "Make room for a considered choice.",
-    "format": "BOF static · Concept",
-    "niche": "Hyperpigmentation · Body care",
-    "client": "Unbranded portfolio concept",
-    "category": "Hyperpigmentation",
-    "awareness": "Product-aware",
-    "headlines": [
-      "Make room for a considered choice."
-    ],
-    "hooks": [
-      "Make room for a considered choice."
-    ],
-    "body": [
-      "Take another look at body care for your uneven-tone routine.",
-      "CTA: Find your next step",
-      "A bottom-of-funnel creative concept for returning visitors considering a purchase. Generic packaging is illustrative. No campaign results are attributed to this concept."
-    ],
-    "words": 43,
-    "images": [
-      "hp-shelf.svg"
-    ],
-    "brief": "New speculative creative, made for this portfolio. Not presented as commissioned, published or performance-tested client work."
-  },
-  {
     "id": "static-hp-dress",
     "title": "The dress wasn't the problem.",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Hyperpigmentation · Body care",
     "category": "Hyperpigmentation",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "Problem Aware",
     "headlines": [
       "The dress wasn't the problem."
@@ -4857,10 +4757,10 @@
   {
     "id": "static-hp-scrub",
     "title": "Not another scrub.",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Hyperpigmentation · Body care",
     "category": "Hyperpigmentation",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "Solution Aware",
     "headlines": [
       "Not another scrub."
@@ -4881,10 +4781,10 @@
   {
     "id": "static-herbal-cleanse-outfit",
     "title": "Dressed for the afternoon bloat?",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Herbal cleanse drops · Wellness",
     "category": "Herbal cleanse drops",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "Problem Aware",
     "headlines": [
       "Dressed for the afternoon bloat?"
@@ -4905,10 +4805,10 @@
   {
     "id": "static-herbal-cleanse-four",
     "title": "Four botanicals. One closer look.",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Herbal cleanse drops · Wellness",
     "category": "Herbal cleanse drops",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "Solution Aware",
     "headlines": [
       "Four botanicals. One closer look."
@@ -4929,10 +4829,10 @@
   {
     "id": "static-kp-4",
     "title": "Why do the bumps on my arms come back every time I stop scrubbing?",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Keratosis pilaris · Body care",
     "category": "Keratosis pilaris",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Why do the bumps on my arms come back every time I stop scrubbing?"
@@ -4953,10 +4853,10 @@
   {
     "id": "static-kp-5",
     "title": "Think keratosis pilaris is just dry skin?",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Keratosis pilaris · Body care",
     "category": "Keratosis pilaris",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Think keratosis pilaris is just dry skin?"
@@ -4977,10 +4877,10 @@
   {
     "id": "static-hp-1",
     "title": "Arms up",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Hyperpigmentation · Body care",
     "category": "Hyperpigmentation",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Arms up"
@@ -5001,10 +4901,10 @@
   {
     "id": "static-hp-2",
     "title": "If you keep your arms down in every photo",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Hyperpigmentation · Body care",
     "category": "Hyperpigmentation",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "If you keep your arms down in every photo"
@@ -5025,10 +4925,10 @@
   {
     "id": "static-hp-3",
     "title": "Even-looking underarms.",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Hyperpigmentation · Body care",
     "category": "Hyperpigmentation",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Even-looking underarms."
@@ -5049,10 +4949,10 @@
   {
     "id": "static-hp-4",
     "title": "Think scrubbing will fade those dark patches?",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Hyperpigmentation · Body care",
     "category": "Hyperpigmentation",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Think scrubbing will fade those dark patches?"
@@ -5073,10 +4973,10 @@
   {
     "id": "static-hp-5",
     "title": "Is it normal that my inner thighs are darker than the rest of me?",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Hyperpigmentation · Body care",
     "category": "Hyperpigmentation",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Is it normal that my inner thighs are darker than the rest of me?"
@@ -5097,10 +4997,10 @@
   {
     "id": "static-herbal-cleanse-1",
     "title": "Try this in your morning water.",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Herbal cleanse drops · Wellness",
     "category": "Herbal cleanse drops",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Try this in your morning water."
@@ -5121,10 +5021,10 @@
   {
     "id": "static-herbal-cleanse-2",
     "title": "Oregano. A closer look.",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Herbal cleanse drops · Wellness",
     "category": "Herbal cleanse drops",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Oregano. A closer look."
@@ -5145,10 +5045,10 @@
   {
     "id": "static-herbal-cleanse-3",
     "title": "Jeans that fit at 4PM",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Herbal cleanse drops · Wellness",
     "category": "Herbal cleanse drops",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Jeans that fit at 4PM"
@@ -5169,10 +5069,10 @@
   {
     "id": "static-herbal-cleanse-4",
     "title": "Why am I bloated every afternoon when I eat clean?",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Herbal cleanse drops · Wellness",
     "category": "Herbal cleanse drops",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "Why am I bloated every afternoon when I eat clean?"
@@ -5193,10 +5093,10 @@
   {
     "id": "static-herbal-cleanse-5",
     "title": "A morning herbal cleanse.",
-    "format": "Static · Concept",
+    "format": "Static",
     "niche": "Herbal cleanse drops · Wellness",
     "category": "Herbal cleanse drops",
-    "client": "Unbranded portfolio concept",
+    "client": "Unbranded portfolio creative",
     "awareness": "",
     "headlines": [
       "A morning herbal cleanse."
