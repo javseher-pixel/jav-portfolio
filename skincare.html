@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Jav · Skincare & Wellness Creative Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a copywriter's swipe file. Results up top, then the work as readable cards that open into a full reading view, then the images. */
+:root{
+  --bg:#f5f6f3; --surface:#ffffff; --ink:#18212b; --muted:#5b6670; --line:#dfe3df;
+  --accent:#1f5f5b; --accent-ink:#ffffff; --mark:#f3e27a; --mark-ink:#18212b;
+  --bar-spend:#9fb3ad; --bar-rev:#1f5f5b; --good:#1d7a4f; --warn:#9a6a12;
+  --f-display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --f-read:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --r:10px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#11161b; --surface:#181f26; --ink:#e7ebe8; --muted:#9aa5ad; --line:#2a333b;
+  --accent:#6cc0b6; --accent-ink:#0d1714; --mark:#5c5420; --mark-ink:#f5efc8;
+  --bar-spend:#3d4c55; --bar-rev:#6cc0b6; --good:#6fd19c; --warn:#e0b75a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161b; --surface:#181f26; --ink:#e7ebe8; --muted:#9aa5ad; --line:#2a333b;
+  --accent:#6cc0b6; --accent-ink:#0d1714; --mark:#5c5420; --mark-ink:#f5efc8;
+  --bar-spend:#3d4c55; --bar-rev:#6cc0b6; --good:#6fd19c; --warn:#e0b75a; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-read);font-size:17px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.01em}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* nav */
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;padding-block:12px;overflow-x:auto}
+nav.top .brand{font-family:var(--f-display);font-weight:800;font-size:18px;white-space:nowrap}
+nav.top .links{display:flex;gap:6px;margin-left:auto}
+nav.top .links a{font-family:var(--f-display);font-weight:500;font-size:15px;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:999px;white-space:nowrap}
+nav.top .links a:hover{background:var(--line)}
+
+/* hero */
+.hero .wrap{padding-block:56px 40px;display:grid;gap:28px}
+.hero h1{font-size:clamp(34px,5.6vw,60px);font-weight:800;line-height:1.04;max-width:16ch}
+.hero h1 mark{background:linear-gradient(transparent 58%,var(--mark) 58%);color:inherit;padding:0 .08em}
+.hero p.lede{font-size:20px;max-width:58ch;color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:grid;gap:4px;min-width:0}
+.stat b{font-family:var(--f-display);font-weight:700;font-size:clamp(26px,3.4vw,36px);font-variant-numeric:tabular-nums;line-height:1.1}
+.stat span{font-family:var(--f-mono);font-size:12px;color:var(--muted);letter-spacing:.02em}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+section{padding-block:48px;border-top:1px solid var(--line)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:24px}
+.sec-head h2{font-size:clamp(26px,3.4vw,36px);font-weight:700}
+.sec-head p{margin:4px 0 0;color:var(--muted);max-width:60ch}
+
+/* results */
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 18px 10px}
+.legend{display:flex;gap:18px;font-family:var(--f-mono);font-size:12px;color:var(--muted);margin-bottom:12px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.rows{display:grid;gap:7px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) 58px;gap:10px;align-items:center;font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.row .lbl{color:var(--muted)}
+.row .bars{display:grid;gap:2px;min-width:0}
+.row .bar{height:9px;border-radius:2px}
+.row .bar.s{background:var(--bar-spend)} .row .bar.r{background:var(--bar-rev)}
+.row .roas{text-align:right;font-weight:500}
+.row .roas.up{color:var(--good)} .row .roas.dn{color:var(--muted)}
+.row:hover .lbl{color:var(--ink)}
+.tip{font-family:var(--f-mono);font-size:12px;color:var(--muted);min-height:1.4em;margin-top:10px}
+.axis{display:grid;grid-template-columns:52px minmax(0,1fr) 58px;gap:10px;font-family:var(--f-mono);font-size:11px;color:var(--muted);margin-top:6px}
+.axis div{display:flex;justify-content:space-between}
+.proof{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:20px;align-items:start}
+.proof p{margin:0;color:var(--muted);font-size:15px}
+.proof button{all:unset;cursor:pointer;display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
+.proof button img{display:block;width:100%;height:220px;object-fit:cover;object-position:top}
+.proof button span{display:block;font-family:var(--f-mono);font-size:12px;padding:8px 10px;color:var(--muted)}
+@media (max-width:700px){.proof{grid-template-columns:1fr}}
+
+/* filters + cards */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--f-display);font-weight:500;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px;margin-top:20px}
+.card{all:unset;box-sizing:border-box;cursor:pointer;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;overflow:hidden;min-width:0;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card .thumb{aspect-ratio:16/9;width:100%;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+.card .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.02em;padding:3px 8px;border-radius:4px;background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.tag.fmt{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.card h3{font-size:21px;font-weight:700;line-height:1.2}
+.card blockquote{margin:0;font-size:16px;line-height:1.5;color:var(--ink);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.card blockquote::before{content:"Hook  ";font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.card .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:6px}
+.card .foot b{color:var(--accent);font-weight:500}
+
+/* gallery */
+.gal{columns:4 220px;column-gap:12px;margin-bottom:28px}
+.gal-h{font-family:var(--f-mono);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.gal button{all:unset;cursor:zoom-in;display:block;margin-bottom:12px;break-inside:avoid;border-radius:8px;overflow:hidden;position:relative}
+.gal img{display:block;width:100%}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-family:var(--f-mono);font-size:11px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.gal button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{padding-block:32px 48px;color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+/* reader */
+.reader{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+.reader .bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.reader .bar .wrap{display:flex;gap:12px;align-items:center;padding-block:10px;max-width:780px}
+.btn{font-family:var(--f-display);font-weight:500;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}
+.reader .bar .t{font-family:var(--f-display);font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+.reader article{max-width:780px;margin:0 auto;padding-block:32px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.reader h1{font-size:clamp(30px,4.6vw,44px);font-weight:800;line-height:1.08;margin:12px 0 14px}
+.reader .brief{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;font-size:16px;color:var(--muted);margin:16px 0}
+.reader h2{font-size:14px;font-family:var(--f-mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:36px 0 12px}
+.heads{margin:0;padding-left:1.2em}
+.heads li{font-family:var(--f-display);font-weight:500;font-size:19px;margin-bottom:4px}
+.hook{border-left:3px solid var(--mark);background:var(--surface);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:12px}
+.hook .n{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
+.hook p{margin:0 0 6px}.hook p:last-child{margin:0}
+.body p{margin:0 0 .9em;max-width:65ch}
+.body h3{font-family:var(--f-mono);font-size:13px;font-weight:500;color:var(--accent);margin:26px 0 8px;letter-spacing:.04em}
+.body .dir{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin:0 0 .5em}
+.body .sp{font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;color:var(--accent);margin-right:6px}
+.body p.ps{font-style:italic}
+.strip{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;margin-top:20px}
+.strip img{height:220px;width:auto;border-radius:6px;flex:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:30;background:rgba(8,12,15,.9);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lb img{max-height:88vh;max-width:100%;border-radius:6px}
+.lb .cap{color:#e7ebe8;font-family:var(--f-mono);font-size:12px;margin-top:10px;text-align:center}
+.lb .x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:calc(14px + env(safe-area-inset-right,0px));background:#fff;color:#111;border:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+:root{--bg:#f5f0e9;--surface:#fffdf9;--ink:#343b32;--muted:#6e7167;--line:#deded2;--accent:#455c48;--mark:#dfd4bc;--r:16px}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#191e19;--surface:#232a23;--ink:#efede5;--muted:#b5b9ac;--line:#3b4438;--accent:#acc3a6;--mark:#5e6046}}
+.hero .wrap{padding-block:76px 52px}.hero h1{font-family:var(--f-read);font-weight:400;font-size:clamp(44px,7vw,78px);max-width:20ch;line-height:1.06}.hero .eyebrow{color:var(--accent)}
+.hero .lede{max-width:51ch;font-size:22px}.stats{margin-top:14px}.stat{background:transparent;border-radius:0;border:0;border-left:1px solid var(--line)}
+.card .thumb{aspect-ratio:4/3}.card h3{font-family:var(--f-read);font-size:27px;font-weight:500}.card .in{padding:23px}.grid{gap:22px}.chip{padding:9px 17px}
+.strip img{cursor:zoom-in}.sec-head h2{font-family:var(--f-read);font-size:42px;font-weight:400}.sec-head p{font-size:18px}.reader .strip{scroll-snap-type:x proximity}.strip img{scroll-snap-align:start}
+.hero-cta{font-family:var(--f-display);font-size:16px;text-decoration:none;display:flex;gap:26px;align-items:center;width:fit-content;border-bottom:1px solid var(--accent);padding-bottom:7px}.hero-cta span{font-size:24px}
+@media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}.hero .wrap{padding-block:44px 32px}nav.top .wrap{gap:6px}nav.top .links a{font-size:12px;padding:6px 8px}.stat{padding:12px}.sec-head h2{font-size:34px}}
+</style>
+
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <span class="brand">Jav</span>
+  <div class="links"><a href="./">Full portfolio</a><a href="#work">Selected work</a><a href="#results">Results</a><a href="#images">Image library</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="eyebrow">Direct response copywriter · Skincare &amp; wellness</span>
+  <h1>Stories that make<br>skin care <mark>personal</mark>.</h1>
+  <p class="lede">A selection of Keratosis pilaris and Hyperpigmentation body-care natives, Bio wellness copy, and considered conversion creative. Explore the hooks, read the full stories, and see the images behind the work.</p>
+  <a class="hero-cta" href="#work">Explore the selected work <span aria-hidden="true">↗</span></a>
+  <div class="stats">
+    <div class="stat"><b>€324K</b><span>Ad spend · 90 days</span></div>
+    <div class="stat"><b>€338K</b><span>Purchase value</span></div>
+    <div class="stat"><b>1.35</b><span>Best ad ROAS</span></div>
+    <div class="stat"><b>30</b><span>New natives · 4 static concepts</span></div>
+  </div>
+</div></header>
+
+<section id="results"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Results</span><h2>Ad spend over 90 days</h2>
+    <p>Top 20 ads by spend, from Meta Ads Manager. Bars show spend against purchase value; the right column is ROAS.</p></div>
+  </div>
+  <div class="chart">
+    <div class="legend"><span><i style="background:var(--bar-spend)"></i>Spend</span><span><i style="background:var(--bar-rev)"></i>Purchase value</span><span style="color:var(--good)">● ROAS ≥ 1.0</span></div>
+    <div class="rows" id="rows"></div>
+    <div class="axis"><span></span><div><span>€0</span><span>€28K</span><span>€56K</span></div><span></span></div>
+    <div class="tip" id="tip">Hover a row to see the figures.</div>
+  </div>
+  <div class="proof">
+    <p>The top ad ran <strong>€49.4K</strong> of spend at <strong>1.13 ROAS</strong>. Nine of the top 20 ads returned more than they spent, and the ten biggest ads alone carried <strong>€260K</strong>. The original Ads Manager screenshot is on the right. These existing portfolio results are not attributed to the newly added samples or static concepts.</p>
+    <button type="button" id="shot"><img src="img/adspend.png" alt="Ads Manager screenshot of 90-day spend"><span>View original screenshot</span></button>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Work</span><h2>Skincare, with a story.</h2>
+    <p>20 Keratosis pilaris &amp; Hyperpigmentation natives, 10 Bio natives, and 4 new BOF static concepts. Original portfolio work is also available below. Open any piece for every hook, the full copy, and its images. Client identities and product links are removed.</p></div>
+    <div class="chips" id="chips" role="group" aria-label="Filter pieces"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="images"><div class="wrap">
+  <div class="sec-head">
+    <div><span class="eyebrow">Images</span><h2>Native images</h2>
+    <p>Accompanying story images and illustrative static concepts, grouped by product category. Open an image to see it in full.</p></div>
+  </div>
+  <div id="gal"></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Jav · Skincare, wellness &amp; direct response</span>
+  <span>Figures from Meta Ads Manager, 90-day window.</span>
+</div></footer>
+
+<div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-labelledby="r-title">
+  <div class="bar"><div class="wrap"><button class="btn" id="r-close" type="button">← Back</button><span class="t" id="r-bar"></span><button class="btn" id="r-next" type="button">Next →</button></div></div>
+  <article id="r-body"></article>
+</div>
+<div class="lb" id="lb" hidden><div><img id="lb-img" alt=""><div class="cap" id="lb-cap"></div></div><button class="btn x" id="lb-x" type="button">Close</button></div>
+
+<script>
+const ADS=[[49435.48,55708.72],[38864.18,41701.69],[26693.96,23037.39],[24786.77,30005.39],[24683.65,23530.96],[19704.47,25011.68],[19670.33,17709.82],[16325.42,22012.46],[16223.01,13309.04],[12334.88,9894.45],[11343.95,10989.86],[9099.66,8643.05],[7527.01,7157.69],[7514.91,9257.23],[7328.60,8005.76],[6860.50,6244.59],[6852.27,5805.40],[6527.13,6538.58],[6272.67,8004.53],[6146.58,5185.52]];
+const MAX=56000, eur=n=>"€"+n.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2});
+const rows=document.getElementById("rows"), tip=document.getElementById("tip");
+ADS.forEach(([s,r],i)=>{
+  const roas=r/s, el=document.createElement("div"); el.className="row"; el.tabIndex=0;
+  el.innerHTML=`<span class="lbl">Ad ${i+1}</span><div class="bars"><div class="bar s" style="width:${s/MAX*100}%"></div><div class="bar r" style="width:${r/MAX*100}%"></div></div><span class="roas ${roas>=1?"up":"dn"}">${roas.toFixed(2)}</span>`;
+  const show=()=>tip.textContent=`Ad ${i+1}: spend ${eur(s)} · purchase value ${eur(r)} · ROAS ${roas.toFixed(2)}`;
+  el.addEventListener("mouseenter",show); el.addEventListener("focus",show);
+  rows.appendChild(el);
+});
+
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let PIECES=[], filter="Skincare", order=[];
+const FILTERS=["Skincare","Keratosis pilaris","Hyperpigmentation","Bio","BOF statics","All","VSL","Joint health · UK","Eye health · US"];
+function match(p,f){
+  if(f==="All")return true;
+  if(f==="Skincare")return ["Keratosis pilaris","Hyperpigmentation"].includes(p.category);
+  if(["Keratosis pilaris","Hyperpigmentation","Bio"].includes(f))return p.category===f && p.format==="Long-form native";
+  if(f==="BOF statics")return p.format.startsWith("BOF");
+  if(f==="Long-form natives")return p.format==="Long-form native";
+  if(f==="VSL")return p.format.startsWith("VSL");
+  if(f==="Joint health · UK")return !p.category && p.niche.includes("UK");
+  if(f==="Eye health · US")return !p.category && p.niche.includes("US");
+}
+function chips(){
+  const c=document.getElementById("chips"); c.innerHTML="";
+  FILTERS.forEach(f=>{const b=document.createElement("button");b.className="chip";b.type="button";b.textContent=f;b.setAttribute("aria-pressed",f===filter);b.onclick=()=>{filter=f;chips();cards()};c.appendChild(b)});
+}
+function firstHook(p){return p.hooks[0].split("\n").join(" ")}
+function cards(){
+  const g=document.getElementById("grid"); g.innerHTML="";
+  order=PIECES.filter(p=>match(p,filter));
+  order.forEach(p=>{
+    const b=document.createElement("button"); b.className="card"; b.type="button";
+    b.innerHTML=(p.images[0]?`<img class="thumb" src="img/${p.images[0]}" alt="${esc(p.title)}" loading="lazy">`:"")+
+      `<div class="in"><div class="tags"><span class="tag fmt">${esc(p.format)}</span><span class="tag">${esc(p.niche)}</span>${p.awareness?`<span class="tag">${esc(p.awareness)}</span>`:""}</div>
+      <h3>${esc(p.title)}</h3><blockquote>${esc(firstHook(p))}</blockquote>
+      <div class="foot"><span>${p.words.toLocaleString()} words · ${p.hooks.length} hooks</span><b>Read →</b></div></div>`;
+    b.onclick=()=>{location.hash=p.id};
+    g.appendChild(b);
+  });
+}
+function bodyHTML(p){
+  return p.body.map(l=>{
+    if(l.startsWith("## "))return `<h3>${esc(l.slice(3))}</h3>`;
+    if(l.startsWith("> "))return `<p class="dir">${esc(l.slice(2))}</p>`;
+    const sp=l.match(/^(PATIENT|DR\. HALE):\s*(.*)$/);
+    if(sp)return `<p><span class="sp">${sp[1]}</span>${esc(sp[2])}</p>`;
+    if(/^P\.(P\.)*S/.test(l))return `<p class="ps">${esc(l)}</p>`;
+    return `<p>${esc(l)}</p>`;
+  }).join("");
+}
+const reader=document.getElementById("reader");
+function openPiece(id){
+  const p=PIECES.find(x=>x.id===id); if(!p){closeReader();return}
+  const hooks=p.hooks.map((h,i)=>`<div class="hook"><span class="n">Hook ${i+1}${p.hooklabels?" · "+esc(p.hooklabels[i]):""}</span>${h.split("\n").map(l=>{const sp=l.match(/^(PATIENT|DR\. HALE):\s*(.*)$/);return sp?`<p><span class="sp">${sp[1]}</span>${esc(sp[2])}</p>`:`<p>${esc(l)}</p>`}).join("")}</div>`).join("");
+  document.getElementById("r-bar").textContent=p.title;
+  document.getElementById("r-body").innerHTML=
+    `<div class="tags"><span class="tag fmt">${esc(p.format)}</span><span class="tag">${esc(p.niche)}</span>${p.awareness?`<span class="tag">${esc(p.awareness)}</span>`:""}<span class="tag">${esc(p.client)}</span><span class="tag">${p.words.toLocaleString()} words</span></div>
+     <h1 id="r-title">${esc(p.title)}</h1>
+     ${p.brief?`<div class="brief">${esc(p.brief)}</div>`:""}
+     ${p.images.length?`<div class="strip">${p.images.map(i=>`<img src="img/${i}" alt="${esc(p.title)} — accompanying image" loading="lazy" tabindex="0" role="button">`).join("")}</div>`:""}
+     ${p.headlines.length?`<h2>Headline options</h2><ol class="heads">${p.headlines.map(h=>`<li>${esc(h)}</li>`).join("")}</ol>`:""}
+     <h2>Hooks</h2>${hooks}
+     <h2>${p.format.startsWith("VSL")?"Script":"Body"}</h2><div class="body">${bodyHTML(p)}</div>`;
+  document.querySelectorAll('.strip img').forEach(img=>{img.onclick=()=>openLB(img.src,img.alt);img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();img.click()}}});
+  reader.hidden=false; reader.scrollTop=0; document.body.style.overflow="hidden";
+  document.getElementById("r-close").focus();
+}
+function closeReader(){reader.hidden=true;document.body.style.overflow="";}
+function route(){const id=location.hash.slice(1); if(PIECES.some(p=>p.id===id))openPiece(id); else closeReader();}
+document.getElementById("r-close").onclick=()=>{history.replaceState(null,"",location.pathname+location.search+"#work");closeReader();document.getElementById("work").scrollIntoView()};
+document.getElementById("r-next").onclick=()=>{const list=order.length?order:PIECES;const i=list.findIndex(p=>p.id===location.hash.slice(1));location.hash=list[(i+1)%list.length].id};
+window.addEventListener("hashchange",route);
+
+const lb=document.getElementById("lb");
+function openLB(src,cap){document.getElementById("lb-img").src=src;document.getElementById("lb-img").alt=cap;document.getElementById("lb-cap").textContent=cap;lb.hidden=false;document.getElementById("lb-x").focus()}
+lb.onclick=e=>{if(e.target===lb||e.target.id==="lb-x")lb.hidden=true};
+document.getElementById("shot").onclick=()=>openLB("img/adspend.png","Meta Ads Manager · top 20 ads by spend · 90 days");
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!lb.hidden)lb.hidden=true;else if(!reader.hidden)document.getElementById("r-close").click()}});
+
+fetch("pieces.json").then(r=>r.json()).then(d=>{
+  PIECES=[...d.filter(p=>p.category),...d.filter(p=>!p.category)]; chips(); cards();
+  const EXTRA=["NB_1","NB_11","NB_12","NB_13","NB_14","NB_15","NB_16","NB_17","NB_19","NB_20","NB_24","NB_29","NB_35"].map(n=>n+".jpg");
+  const groups=[["Keratosis pilaris · Body care",[]],["Hyperpigmentation · Uneven tone",[]],["Bio · Gut health",[]],["BOF · Portfolio concepts",[]],["Eye health · US",[]],["Joint health · UK",[]]];
+  d.filter(p=>p.images.length).forEach(p=>p.images.forEach(i=>groups[p.format.startsWith('BOF')?3:p.category==='Keratosis pilaris'?0:p.category==='Hyperpigmentation'?1:p.category==='Bio'?2:p.niche.includes('UK')?5:4][1].push([i,p.title,p.id])));
+  EXTRA.forEach(i=>groups[4][1].push([i,"Eye-health native",null]));
+  const host=document.getElementById("gal");
+  groups.forEach(([name,items])=>{
+    const h=document.createElement("h3"); h.className="gal-h"; h.textContent=`${name} · ${items.length} images`; host.appendChild(h);
+    const gal=document.createElement("div"); gal.className="gal"; host.appendChild(gal);
+    items.forEach(([i,cap,id])=>{
+      const b=document.createElement("button"); b.type="button";
+      b.innerHTML=`<img src="img/${i}" alt="Native image: ${esc(cap)}" loading="lazy"><span>${esc(cap)}</span>`;
+      b.onclick=()=>openLB("img/"+i,cap); gal.appendChild(b);
+    });
+  });
+  route();
+}).catch(()=>{document.getElementById("grid").innerHTML='<p>The pieces could not load. Refresh the page to try again.</p>'});
+</script>
+
+</body>
+</html>
