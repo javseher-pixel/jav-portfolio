@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -153,6 +153,10 @@ footer .wrap{padding-block:32px 48px;color:var(--muted);font-size:15px;display:f
 .strip img{cursor:zoom-in}.sec-head h2{font-family:var(--f-read);font-size:42px;font-weight:400}.sec-head p{font-size:18px}.reader .strip{scroll-snap-type:x proximity}.strip img{scroll-snap-align:start}
 .hero-cta{font-family:var(--f-display);font-size:16px;text-decoration:none;display:flex;gap:26px;align-items:center;width:fit-content;border-bottom:1px solid var(--accent);padding-bottom:7px}.hero-cta span{font-size:24px}
 @media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}.hero .wrap{padding-block:44px 32px}nav.top .wrap{gap:6px}nav.top .links a{font-size:12px;padding:6px 8px}.stat{padding:12px}.sec-head h2{font-size:34px}}
+
+.card.static-card .thumb{aspect-ratio:1;object-fit:contain;background:var(--surface)}
+@media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}nav.top .wrap{gap:6px}nav.top .links a{font-size:12px;padding:6px 8px}}
+:root[data-theme="dark"]{--bg:#191e19;--surface:#232a23;--ink:#efede5;--muted:#b5b9ac;--line:#3b4438;--accent:#acc3a6;--mark:#5e6046}
 </style>
 
 </head>
@@ -165,13 +169,13 @@ footer .wrap{padding-block:32px 48px;color:var(--muted);font-size:15px;display:f
 <header class="hero"><div class="wrap">
   <span class="eyebrow">Direct response copywriter · Skincare &amp; wellness</span>
   <h1>Stories that make<br>skin care <mark>personal</mark>.</h1>
-  <p class="lede">A selection of Keratosis pilaris and Hyperpigmentation body-care natives, Bio wellness copy, and considered conversion creative. Explore the hooks, read the full stories, and see the images behind the work.</p>
+  <p class="lede">A selection of keratosis pilaris and hyperpigmentation body-care natives, herbal cleanse copy, and considered conversion creative. Explore the hooks, read the full stories, and see the images behind the work.</p>
   <a class="hero-cta" href="#work">Explore the selected work <span aria-hidden="true">↗</span></a>
   <div class="stats">
     <div class="stat"><b>€324K</b><span>Ad spend · 90 days</span></div>
     <div class="stat"><b>€338K</b><span>Purchase value</span></div>
     <div class="stat"><b>1.35</b><span>Best ad ROAS</span></div>
-    <div class="stat"><b>30</b><span>New natives · 4 static concepts</span></div>
+    <div class="stat"><b>15</b><span>New natives · 20 static concepts</span></div>
   </div>
 </div></header>
 
@@ -195,7 +199,7 @@ footer .wrap{padding-block:32px 48px;color:var(--muted);font-size:15px;display:f
 <section id="work"><div class="wrap">
   <div class="sec-head">
     <div><span class="eyebrow">Work</span><h2>Skincare, with a story.</h2>
-    <p>20 Keratosis pilaris &amp; Hyperpigmentation natives, 10 Bio natives, and 4 new BOF static concepts. Original portfolio work is also available below. Open any piece for every hook, the full copy, and its images. Client identities and product links are removed.</p></div>
+    <p>10 keratosis pilaris &amp; hyperpigmentation natives, 5 herbal cleanse natives, and 20 static concepts. Original portfolio work is also available below. Open any piece for every hook, the full copy, and its images. Client identities and product links are removed.</p></div>
     <div class="chips" id="chips" role="group" aria-label="Filter pieces"></div>
   </div>
   <div class="grid" id="grid"></div>
@@ -233,13 +237,13 @@ ADS.forEach(([s,r],i)=>{
 });
 
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let PIECES=[], filter="Skincare", order=[];
-const FILTERS=["Skincare","Keratosis pilaris","Hyperpigmentation","Bio","BOF statics","All","VSL","Joint health · UK","Eye health · US"];
+let PIECES=[], filter=location.hash==="#statics"?"Statics":"Skincare", order=[];
+const FILTERS=["Skincare","Keratosis pilaris","Hyperpigmentation","Herbal cleanse drops","Statics","All","VSL","Joint health · UK","Eye health · US"];
 function match(p,f){
   if(f==="All")return true;
   if(f==="Skincare")return ["Keratosis pilaris","Hyperpigmentation"].includes(p.category);
-  if(["Keratosis pilaris","Hyperpigmentation","Bio"].includes(f))return p.category===f && p.format==="Long-form native";
-  if(f==="BOF statics")return p.format.startsWith("BOF");
+  if(["Keratosis pilaris","Hyperpigmentation","Herbal cleanse drops"].includes(f))return p.category===f;
+  if(f==="Statics")return p.format.startsWith("BOF") || p.format.startsWith("Static");
   if(f==="Long-form natives")return p.format==="Long-form native";
   if(f==="VSL")return p.format.startsWith("VSL");
   if(f==="Joint health · UK")return !p.category && p.niche.includes("UK");
@@ -254,7 +258,7 @@ function cards(){
   const g=document.getElementById("grid"); g.innerHTML="";
   order=PIECES.filter(p=>match(p,filter));
   order.forEach(p=>{
-    const b=document.createElement("button"); b.className="card"; b.type="button";
+    const b=document.createElement("button"); b.className="card"+(p.format.includes("static") || p.format.startsWith("Static") ? " static-card" : ""); b.type="button";
     b.innerHTML=(p.images[0]?`<img class="thumb" src="img/${p.images[0]}" alt="${esc(p.title)}" loading="lazy">`:"")+
       `<div class="in"><div class="tags"><span class="tag fmt">${esc(p.format)}</span><span class="tag">${esc(p.niche)}</span>${p.awareness?`<span class="tag">${esc(p.awareness)}</span>`:""}</div>
       <h3>${esc(p.title)}</h3><blockquote>${esc(firstHook(p))}</blockquote>
@@ -305,8 +309,8 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!lb.hidden)lb.hi
 fetch("pieces.json").then(r=>r.json()).then(d=>{
   PIECES=[...d.filter(p=>p.category),...d.filter(p=>!p.category)]; chips(); cards();
   const EXTRA=["NB_1","NB_11","NB_12","NB_13","NB_14","NB_15","NB_16","NB_17","NB_19","NB_20","NB_24","NB_29","NB_35"].map(n=>n+".jpg");
-  const groups=[["Keratosis pilaris · Body care",[]],["Hyperpigmentation · Uneven tone",[]],["Bio · Gut health",[]],["BOF · Portfolio concepts",[]],["Eye health · US",[]],["Joint health · UK",[]]];
-  d.filter(p=>p.images.length).forEach(p=>p.images.forEach(i=>groups[p.format.startsWith('BOF')?3:p.category==='Keratosis pilaris'?0:p.category==='Hyperpigmentation'?1:p.category==='Bio'?2:p.niche.includes('UK')?5:4][1].push([i,p.title,p.id])));
+  const groups=[["Keratosis pilaris · Body care",[]],["Hyperpigmentation · Uneven tone",[]],["Herbal cleanse drops · Gut health",[]],["Static ads · Portfolio concepts",[]],["Eye health · US",[]],["Joint health · UK",[]]];
+  d.filter(p=>p.images.length).forEach(p=>p.images.forEach(i=>groups[(p.format.startsWith('BOF') || p.format.startsWith('Static'))?3:p.category==='Keratosis pilaris'?0:p.category==='Hyperpigmentation'?1:p.category==='Herbal cleanse drops'?2:p.niche.includes('UK')?5:4][1].push([i,p.title,p.id])));
   EXTRA.forEach(i=>groups[4][1].push([i,"Eye-health native",null]));
   const host=document.getElementById("gal");
   groups.forEach(([name,items])=>{
