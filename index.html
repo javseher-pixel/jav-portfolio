@@ -297,7 +297,7 @@ lb.onclick=e=>{if(e.target===lb||e.target.id==="lb-x")lb.hidden=true};
 document.getElementById("shot").onclick=()=>openLB("img/adspend.png","Meta Ads Manager · top 20 ads by spend · 90 days");
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!lb.hidden)lb.hidden=true;else if(!reader.hidden)document.getElementById("r-close").click()}});
 
-fetch("pieces.json").then(r=>r.json()).then(d=>{
+fetch("pieces.json", {cache:"no-cache"}).then(r=>r.json()).then(d=>{
   PIECES=d; chips(); cards(); if(location.hash==="#statics")document.getElementById("work").scrollIntoView();
   const EXTRA=["NB_1","NB_11","NB_12","NB_13","NB_14","NB_15","NB_16","NB_17","NB_19","NB_20","NB_24","NB_29","NB_35"].map(n=>n+".jpg");
   const groups=[["Keratosis pilaris · Body care",[]],["Hyperpigmentation · Uneven tone",[]],["Herbal cleanse drops · Gut health",[]],["Static ads",[]],["Eye health · US",[]],["Joint health · UK",[]]];
